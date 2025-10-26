@@ -1,0 +1,136 @@
+## =========================
+## .NET Core 9 / ASP.NET Web API
+## =========================
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Tt]emp/
+[Tt]mp/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.userprefs
+
+# Visual Studio Code
+.vscode/
+.history/
+*.code-workspace
+
+# Visual Studio
+.vs/
+*.dbmdl
+*.dbproj.schemaview
+*.jfm
+*.pdb
+*.obj
+*.exe
+*.dll
+*.cache
+*.db
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# ASP.NET specific
+project.lock.json
+project.fragment.lock.json
+artifacts/
+BundleArtifacts/
+App_Data/
+wwwroot/lib/
+wwwroot/dist/
+node_modules/
+bower_components/
+
+# Configs
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# Npm / Yarn
+package-lock.json
+yarn.lock
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+desktop.ini
+
+# Resharper
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# Test results
+TestResult*/
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# Publish
+publish/
+dist/
+out/
+Release/
+Debug/
+
+# Entity Framework
+*.db-shm
+*.db-wal
+Migrations/
+
+# Docker
+docker-compose.override.yml
+.docker/
+*.container
+*.pid
+
+# Azure
+*.PublishSettings
+*.azurePubxml
+PublishProfiles/
+
+# Rider / JetBrains cache
+.idea/
+*.sln.iml
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.lock
+
+# Local tools / secrets
+.local/
+.secret/
+.env
+.env.*
+.env.local
+
+# Others
+*.nupkg
+*.snupkg
+*.nuspec
+*.bak
+*.orig
+
+# Coverage / Analysis tools
+coverage/
+*.coverage
+*.coveragexml
+.coverage/
+.coverlet/
+.vscoverage
